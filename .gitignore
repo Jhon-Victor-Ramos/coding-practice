@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Java / Build
+*.class
+*.jar
+*.war
+build/
+out/
+.gradle/
+
+# IDEs e editores
+.idea/
+.vscode/
+*.iml
+
+# Sistema operacional (Linux / Windows)
+.DS_Store
+Thumbs.db
